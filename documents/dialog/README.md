@@ -52,11 +52,11 @@ documents/dialog/
 
 ### 单元二：用数据表达问题
 
-- [ ] `02-data/05-variables.md`：变量是一个有名字的格子
-- [ ] `02-data/06-types.md`：类型决定这个格子装什么
-- [ ] `02-data/07-expressions.md`：表达式与运算顺序
-- [ ] `02-data/08-scanf.md`：把数据读进来
-- [ ] `02-data/09-check-input.md`：输入不对就停下
+- [x] [02-data/05-variables.md](02-data/05-variables.md)：变量是一个有名字的格子
+- [x] [02-data/06-types.md](02-data/06-types.md)：类型决定这个格子装什么
+- [x] [02-data/07-expressions.md](02-data/07-expressions.md)：表达式与运算顺序
+- [x] [02-data/08-scanf.md](02-data/08-scanf.md)：把数据读进来
+- [x] [02-data/09-check-input.md](02-data/09-check-input.md)：输入不对就停下
 
 ### 单元三：让程序作出选择并重复工作
 

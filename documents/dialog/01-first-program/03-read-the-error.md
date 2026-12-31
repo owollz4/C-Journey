@@ -207,7 +207,7 @@ hello.c:5:5: error: expected declaration or statement at end of input
 
 作者：刚才的分号和花括号都是 `error`，gcc 会直接拦着不让出程序。但它还有一种不拦人的话，叫 `warning`（警告）。
 
-作者：来做个对比实验！在 `main` 里加一行 `int unused;`（意思是定义一个存着不用的变量，变量咱到[单元二](../../02-data/05-variables.md)再细讲，今天先照敲）：
+作者：来做个对比实验！在 `main` 里加一行 `int unused;`（意思是定义一个存着不用的变量，变量咱到[单元二](../02-data/05-variables.md)再细讲，今天先照敲）：
 
 ```c
 #include <stdio.h>
