@@ -268,7 +268,7 @@ hello.c:1:1: note: include ‘<stdio.h>’ or provide a declaration of ‘printf
 
 ## 随堂挑战：把改坏的程序修回来
 
-作者：轮到你当医生啦！把下面这段浑身是毛病的程序敲进 `c-journey` 里的新文件 `exercise.c`（练完可以删）：
+作者：轮到你当医生啦！把下面这段浑身是毛病的程序敲进 `c-journey` 里的新文件 `exercise.c`：
 
 ```c
 #include <stdio.h>

@@ -192,7 +192,7 @@ compilation terminated.
 
 ## 用了不存在的函数，第四站才拦
 
-作者：再看第四站的报错！新建一个临时文件 `link_broken.c`（故意出错的临时文件，练完就删），敲进这段调用了不存在函数 `say_hi()` 的代码（函数咱们到[第 15 章](../../04-functions/15-why-functions.md)细讲）：
+作者：再看第四站的报错！新建一个临时文件 `link_broken.c`，敲进这段调用了不存在函数 `say_hi()` 的代码（函数咱们到[第 15 章](../../04-functions/15-why-functions.md)细讲）：
 
 ```c
 #include <stdio.h>
