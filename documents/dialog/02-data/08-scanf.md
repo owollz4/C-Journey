@@ -185,7 +185,7 @@ bad_fmt.c:6:13: warning: format ‘%f’ expects argument of type ‘float *’,
       |            %lf
 ```
 
-作者：gcc 直接发 `warning` 甚至把 `%lf` 标出来了（`warning` 的分量见[第 3 章](../01-first-program/03-read-the-error.md)）。要是无视警告强跑，它按 4 字节 `float` 往 8 字节 `double` 里硬塞，妥妥的**未定义行为**！我实测喂 `3.5`，印出来的直接成了 `0.00`，钱全飞了！记死：**`scanf` 里 `%lf` 配 `double`，`%f` 配 `float`**。
+作者：gcc 直接发 `warning` 甚至把 `%lf` 标出来了。要是无视警告强跑，它按 4 字节 `float` 往 8 字节 `double` 里硬塞，妥妥的**未定义行为**！我实测喂 `3.5`，印出来的直接成了 `0.00`，钱全飞了！记死：**`scanf` 里 `%lf` 配 `double`，`%f` 配 `float`**。
 
 ## 输入是一串排队的字符
 
